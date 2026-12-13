@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "deny": [
+      "Read(./workspace/**)",
+      "Read(./.venv/**)",
+      "Read(./uv.lock)",
+      "Read(./**/*.npz)"
+    ]
+  }
+}
