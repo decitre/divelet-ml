@@ -29,6 +29,9 @@ path = "src/divelet_ml/__init__.py"
 [tool.hatch.build.targets.sdist]
 include = ["/src", "/tests", "/LICENSE", "/NOTICE.md", "/CONTENT-LICENSE.md"]
 
+[tool.pytest.ini_options]
+addopts = "-q --tb=short"
+
 [tool.coverage.run]
 source = ["src"]
 
